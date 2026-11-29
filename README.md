@@ -109,10 +109,6 @@ Run the standalone training script to fit the end-to-end pipeline on the cleaned
 python 03_train.py
 ```
 * **Purpose:** Fits `SimpleImputer(strategy="median")` $\rightarrow$ `StandardScaler()` $\rightarrow$ `PCA(n_components=0.95)` $\rightarrow$ `RandomForestClassifier` and saves both the trained pipeline and the exact ordered list of 2,422 miRNA feature names to `final_model/rf_model.joblib`.
-* **Expected Output:**
-  ```text
-  Model saved successfully with 2422 features.
-  ```
 
 ---
 
